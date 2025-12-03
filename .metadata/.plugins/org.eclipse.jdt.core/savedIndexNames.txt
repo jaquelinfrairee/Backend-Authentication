@@ -1,0 +1,3 @@
+INDEX VERSION 1.134+/Users/jaquelinfraire/Downloads/auth-api/.metadata/.plugins/org.eclipse.jdt.core
+1865797976.index
+1476245916.index
